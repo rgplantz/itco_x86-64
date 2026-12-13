@@ -2,7 +2,6 @@
 layout: default
 title: x86-64 Corrections
 ---
-{% include mathjax.html %}
 # x86-64 Corrections
 
 *Updated 2025-04-08*
